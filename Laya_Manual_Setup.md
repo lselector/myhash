@@ -4,7 +4,12 @@ Oct 13, 2026 · @Lev Selector
 
 ## Overview
 
-These steps get the Laya demo running on a machine where the repo is already cloned, with no AI help. Plan on about 15 minutes and 2 GB of disk: roughly 1 GB for Python packages and 0.8 GB for the English model. Every command was tested on a Mac on 2026-10-13 with laya 0.4.6, torch 2.14.1 and transformers 5.19.0.
+These steps get the Laya demo running on a machine
+where the repo is already cloned, with no AI help. Plan
+on about 15 minutes and 2 GB of disk: roughly 1 GB for
+Python packages and 0.8 GB for the English model. Every
+command was tested on a Mac on 2026-10-13 with laya
+0.4.6, torch 2.14.1 and transformers 5.19.0.
 
 You need:
 
